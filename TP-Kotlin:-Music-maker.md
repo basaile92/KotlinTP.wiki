@@ -94,6 +94,7 @@ Vous créerez ces 4 classes dans un package music.
 
 10. Créer une classe Output dans un package musicoutput. Copier coller le code java suivant à l'intérieur:
 `
+
 package musicoutput;
 
         import android.media.AudioFormat;
