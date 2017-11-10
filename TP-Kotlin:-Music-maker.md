@@ -92,7 +92,8 @@ Vous créerez ces 4 classes dans un package music.
 
 9. Créer une fonction toStringList(): ArrayList<String>. Elle transforme la partition en une liste de chaînes de caractères décrivant chacune des notes de la partition.
 
-10. Créer une classe Output dans un package musicoutput. Copier coller le code java suivant à l'intérieur:
+10. Créer une classe Output dans un package musicoutput. Copier coller le code java suivant à l'intérieur et transformez le en Kotlin grâce à l'outil:
+
 `
 
 package musicoutput;
