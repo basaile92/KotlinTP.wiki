@@ -84,7 +84,7 @@ Vous créerez ces 4 classes dans un package music.
 * Un rythme
 * Une frequence (ce paramètre est uniquement utilisé pour calculer la fréquence en fonction de la hauteur de la note et de l'octave).
 
-6. Créer une fonction: calculeFrequence() dans la classe Note. Cette fonction calcule la nouvelle fréquence de la Note en fonction de l'octave et de la hauteur et l'assigne à: frequence.
+6. Créer une fonction: calculeFrequence() dans la classe Note. Cette fonction calcule la nouvelle fréquence de la Note en fonction de l'octave et de la hauteur et l'assigne à: frequence. Appelez cette fonction dans le constructeur.
 
 7. Surcharger la méthode toString() de la classe Note afin de pouvoir afficher la description d'une note sous cette forme: "Hauteur Octave Rythme". Exemple: Do 2 Blanche
 
