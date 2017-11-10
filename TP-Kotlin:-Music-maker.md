@@ -50,7 +50,7 @@ Pour représenter les différents types on aura besoin de ces classes:
 * NoteRythme
 * Partition
 
-Vous créerez ces 4 classes dans un package music.
+Vous créerez ces 4 classes dans un package music qui lui se trouvera dans (app/java).
 
 1. Créer la classe NoteHauteur. NoteHauteur est un type énumératif comportant comme paramètre la fréquence associée à la note en octave 1 (Float)
 
