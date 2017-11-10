@@ -36,7 +36,7 @@ Exemple: Une blanche sera joué en 2 battements alors que deux croches seront jo
 
 On ne va pas aller très loin avec ces 7 notes, donc pour la suite, je vais vous introduire le principe d'Octaves. Une octave est un regroupement de notes (De do à si) qui est à une certaine hauteur. Je vous ai présenté au dessus, les fréquences des notes en octave 1. Pour avoir des notes plus aiguës, il va falloir calculer la fréquence à une autre octave. Pour calculer la fréquence d'une note à une autre octave, il suffit de suivre cette formule:
 
-`f1 x 2^n`
+`fn = f1 x 2^n`
 
 ou f1 est la fréquence de la note en octave 1 et n est le numéro d'octave souhaité. 
 
