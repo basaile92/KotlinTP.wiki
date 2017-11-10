@@ -61,6 +61,8 @@ Pour représenter les différents types on aura besoin de ces classes:
                     "La" -> return LA
                     "Si" -> return SI
             }
+            error(R.string.errorHauteurString)
+
 `
 
 3. Créer la classe NoteRythme. NoteRythme est un type énumératif comportant comme paramètre la durée en battements associée à la note (Float).
@@ -72,7 +74,7 @@ Pour représenter les différents types on aura besoin de ces classes:
                 "Noire" -> return Noire
                 "Croche" -> return Croche
             }
-
+            error(R.string.errorRythmeString)
 `
 
 5. Créer la classe Note en utilisant une data class. Note est une classe qui a comme paramètres:
