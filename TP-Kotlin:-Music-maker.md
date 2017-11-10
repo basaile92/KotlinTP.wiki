@@ -53,25 +53,15 @@ Pour représenter les différents types on aura besoin de ces classes:
 2. Créer une fonction statique dans la classe NoteHauteur: stringToNoteHauteur(s : String): NoteHauteur. Ajouter le corps suivant à la fonction (adaptez le en fonction des types énumérés que vous avez produit:
 
 `            when (s) {
-
                     "Do" -> return DO
-
                     "Re" -> return RE
-
                     "Mi" -> return MI
-
                     "Fa" -> return FA
-
                     "Sol" -> return SOL
-
                     "La" -> return LA
-
                     "Si" -> return SI
-
             }
-
             error(R.string.errorHauteurString)
-
 `
 
 3. Créer la classe NoteRythme. NoteRythme est un type énumératif comportant comme paramètre la durée en battements associée à la note (Float).
@@ -79,15 +69,10 @@ Pour représenter les différents types on aura besoin de ces classes:
 4. Créer une fonction statique dans la classe NoteRythme: stringToNoteRythme(s : String): NoteRythme. Ajouter le corps suivant à la fonction (adaptez le en fonction des types énumérés que vous avez produit:
 
 `           when (s) {
-
                 "Blanche" -> return Blanche
-
                 "Noire" -> return Noire
-
                 "Croche" -> return Croche
-
             }
-
             error(R.string.errorRythmeString)
 `
 
