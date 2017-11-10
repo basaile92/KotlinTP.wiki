@@ -1,5 +1,7 @@
 # TP Kotlin: Music Maker
 
+## Court Setup
+
 ## Introduction
 
 Nous allons tout au long de ce TP utiliser Kotlin pour créer une application Android.
@@ -123,4 +125,7 @@ public class Output2 {
 
 `
 
+Vous pouvez maintenant vous amuser à lancer l'application sur l'émulateur. Ajoutez des notes à votre partition puis jouez la partition. 
 
+
+Si vous avez encore du temps, vous pouvez vous entraîner sur les différents idioms de Kotlin: [ICI](https://try.kotlinlang.org/#/Kotlin%20Koans/Introduction/Hello,%20world!/Task.kt) .
