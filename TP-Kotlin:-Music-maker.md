@@ -29,6 +29,7 @@ Voici ci-dessous quelques rythmes simples de notes en fonction du tempo (batteme
 * Croche: 1/2
 * Noire: 1
 * Blanche: 2
+
 Exemple: Une blanche sera joué en 2 battements alors que deux croches seront jouées en 1 battement.
 
 On ne va pas aller très loin avec ces 7 notes, donc pour la suite, je vais vous introduire le principe d'Octaves. Une octave est un regroupement de notes (De do à si) qui est à une certaine hauteur. Je vous ai présenté au dessus, les fréquences des notes en octave 1. Pour avoir des notes plus aiguës, il va falloir calculer la fréquence à une autre octave. Pour calculer la fréquence d'une note à une autre octave, il suffit de suivre cette formule:
@@ -47,6 +48,46 @@ Pour représenter les différents types on aura besoin de ces classes:
 * NoteRythme
 * Partition
 
-1. Créer la classe NoteHauteur. NoteHauteur est un type énumératif comportant comme paramètre la fréquence associée à la note en octave 1
+1. Créer la classe NoteHauteur. NoteHauteur est un type énumératif comportant comme paramètre la fréquence associée à la note en octave 1 (Float)
 
-2. Créer la classe NoteRythme. NoteRythme est un type énumératif comportant comme paramètre la durée en battementr associée à la note.
+2. Créer une fonction statique dans la classe NoteHauteur: stringToNoteHauteur(s : String): NoteHauteur. Ajouter le corps suivant à la fonction (adaptez le en fonction des types énumérés que vous avez produit:
+
+`            when (s) {
+                    "Do" -> return DO
+                    "Re" -> return RE
+                    "Mi" -> return MI
+                    "Fa" -> return FA
+                    "Sol" -> return SOL
+                    "La" -> return LA
+                    "Si" -> return SI
+            }
+`
+
+3. Créer la classe NoteRythme. NoteRythme est un type énumératif comportant comme paramètre la durée en battements associée à la note (Float).
+
+4. Créer une fonction statique dans la classe NoteRythme: stringToNoteRythme(s : String): NoteRythme. Ajouter le corps suivant à la fonction (adaptez le en fonction des types énumérés que vous avez produit:
+
+`           when (s) {
+                "Blanche" -> return Blanche
+                "Noire" -> return Noire
+                "Croche" -> return Croche
+            }
+
+`
+
+5. Créer la classe Note en utilisant une data class. Note est une classe qui a comme paramètres:
+* Une hauteur
+* Un numéro d'octave (Int)
+* Un rythme
+* Une frequence (ce paramètre est uniquement utilisé pour calculer la fréquence en fonction de la hauteur de la note et de l'octave).
+
+6. Créer une fonction: calculeFrequence() dans la classe Note. Cette fonction calcule la nouvelle fréquence de la Note en fonction de l'octave et de la hauteur et l'assigne à: frequence.
+
+7. Surcharger la méthode toString() de la classe Note afin de pouvoir afficher la description d'une note sous cette forme: "Hauteur Octave Rythme". Exemple: Do 2 Blanche
+
+8. Créer la classe Partition. Celle-ci hérite de ArrayList<Note>
+
+9. Créer une fonction toStringList(): ArrayList<String>. Elle transforme la partition en une liste de chaînes de caractères décrivant chacune des notes de la partition.
+
+
+
