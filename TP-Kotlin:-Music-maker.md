@@ -25,6 +25,12 @@ Voici donc ci-dessous la fréquence de chacune des notes (On oubliera pour simpl
 * La: 55
 * Si: 61.74
 
+Voici ci-dessous quelques rythmes simples de notes en fonction du tempo (battement sur lequel les notes sont jouées)
+* Croche: 1/2
+* Noire: 1
+* Blanche: 2
+Exemple: Une blanche sera joué en 2 battements alors que deux croches seront jouées en 1 battement.
+
 On ne va pas aller très loin avec ces 7 notes, donc pour la suite, je vais vous introduire le principe d'Octaves. Une octave est un regroupement de notes (De do à si) qui est à une certaine hauteur. Je vous ai présenté au dessus, les fréquences des notes en octave 1. Pour avoir des notes plus aiguës, il va falloir calculer la fréquence à une autre octave. Pour calculer la fréquence d'une note à une autre octave, il suffit de suivre cette formule:
 `f1 x 2^n`
 ou f1 est la fréquence de la note en octave 1 et n est le numéro d'octave souhaité. 
@@ -40,3 +46,7 @@ Pour représenter les différents types on aura besoin de ces classes:
 * NoteHauteur
 * NoteRythme
 * Partition
+
+1. Créer la classe NoteHauteur. NoteHauteur est un type énumératif comportant comme paramètre la fréquence associée à la note en octave 1
+
+2. Créer la classe NoteRythme. NoteRythme est un type énumératif comportant comme paramètre la durée en battementr associée à la note.
