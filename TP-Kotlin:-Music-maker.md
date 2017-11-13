@@ -70,7 +70,8 @@ Vous créerez ces 4 classes dans un package music qui lui se trouvera dans (app/
 
 2. Créer une fonction statique dans la classe NoteHauteur: stringToNoteHauteur(s : String): NoteHauteur. Ajouter le corps suivant à la fonction (adaptez le en fonction des types énumérés que vous avez produit:
 
-`            when (s) {
+```kotlin
+            when (s) {
                     "Do" -> return DO
                     "Re" -> return RE
                     "Mi" -> return MI
@@ -80,19 +81,20 @@ Vous créerez ces 4 classes dans un package music qui lui se trouvera dans (app/
                     "Si" -> return SI
             }
             error(R.string.errorHauteurString)
-`
+```
 
 3. Créer la classe NoteRythme. NoteRythme est un type énumératif comportant comme paramètre "temps" la durée en battements associée à la note (Float).
 
 4. Créer une fonction statique dans la classe NoteRythme: stringToNoteRythme(s : String): NoteRythme. Ajouter le corps suivant à la fonction (adaptez le en fonction des types énumérés que vous avez produit:
 
-`           when (s) {
+```kotlin
+           when (s) {
                 "Blanche" -> return Blanche
                 "Noire" -> return Noire
                 "Croche" -> return Croche
             }
             error(R.string.errorRythmeString)
-`
+```
 
 5. Créer la classe Note en utilisant une data class. Note est une classe qui a comme paramètres:
 * Une hauteur
@@ -110,7 +112,7 @@ Vous créerez ces 4 classes dans un package music qui lui se trouvera dans (app/
 
 10. Créer une classe Output dans un package musicoutput. Copier coller le code java suivant à l'intérieur et transformez le en Kotlin grâce à l'outil:
 
-`
+```java
 
 package musicoutput;
 
@@ -137,7 +139,7 @@ public class Output2 {
     }
 }
 
-`
+```
 
 Vous pouvez maintenant vous amuser à lancer l'application sur l'émulateur. Ajoutez des notes à votre partition puis jouez la partition. 
 
