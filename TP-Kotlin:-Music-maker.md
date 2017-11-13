@@ -4,20 +4,16 @@
 ## Court Setup
 Pour le projet: (Premier lancement d'Android Studio)
 
--Lancez Android Studio 3.0 sur votre machine.
-
--Clickez sur "Next", puis "Standard" et "Next, ensuite choisissez votre thème puis appuyez sur "Next" 
-
--Cliquez sur Checkout from Version Control et sélectionnez Git.
-
--Ajoutez: https://github.com/basaile92/KotlinTP.git dans Git repository URL.
+- Lancez Android Studio 3.0 sur votre machine.
+- Clickez sur "Next", puis "Standard" et "Next, ensuite choisissez votre thème puis appuyez sur "Next" 
+- Cliquez sur Checkout from Version Control et sélectionnez Git.
+- Ajoutez: https://github.com/basaile92/KotlinTP.git dans Git repository URL.
 
 Pour l'emulateur:
 
--Sélectionnez AVD Manager
+- Sélectionnez AVD Manager
 ![Indication AVD Manager](https://i.stack.imgur.com/ihMMq.png)
-
--Sélectionnez "Create Virtual Device", "Nexus 5X" et "API 27" tout en avançant dans les menus en appuyant sur "Next" puis à la fin sur "Finish".
+- Sélectionnez "Create Virtual Device", "Nexus 5X" et "API 27" tout en avançant dans les menus en appuyant sur "Next" puis à la fin sur "Finish".
 
 Votre environnement de travail est prêt.
 
