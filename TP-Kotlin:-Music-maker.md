@@ -2,11 +2,11 @@
 
 
 ## Court Setup
-Pour le projet:
+Pour le projet: (Premier lancement d'Android Studio)
 
 -Lancez Android Studio 3.0 sur votre machine.
 
-- Clickez sur "Next", puis "Standard" et "Next, ensuite choisissez votre thême puis appuyez sur "Next" 
+-Clickez sur "Next", puis "Standard" et "Next, ensuite choisissez votre thème puis appuyez sur "Next" 
 
 -Cliquez sur Checkout from Version Control et sélectionnez Git.
 
