@@ -1,5 +1,6 @@
 # TP Kotlin: Music Maker
 
+![Mozart](https://d1bq5g7z9i92ue.cloudfront.net/pictures/12/44/124442/Mozart-Piano-Sonatas-01.jpg)
 
 ## Court Setup
 Pour le projet: (Premier lancement d'Android Studio)
