@@ -19,6 +19,9 @@ Pour l'emulateur:
 
 Votre environnement de travail est prêt.
 
+Pour tester régulièrement votre projet, appuyez sur l'icone "Run" dans Android Studio et sélectionner l'émulateur créé.
+![Run](https://1.bp.blogspot.com/-tiW6x503J_c/WLhSflDxIHI/AAAAAAAAD8A/EUwQJ8GmeCQzTT9OBG-KR8x9qumvVyhcwCLcB/s1600/Screen%2BShot%2B2017-03-02%2Bat%2B9.12.10%2BAM.png)
+
 ## Introduction
 
 Nous allons tout au long de ce TP utiliser Kotlin pour créer une application Android.
