@@ -143,6 +143,8 @@ public class Output2 {
 
 Vous pouvez maintenant vous amuser à lancer l'application sur l'émulateur. Ajoutez des notes à votre partition puis jouez la partition. 
 
+Sur les ordinateurs de la Fac, branchez des écouteurs afin de pouvoir tester l'application.
+
 Quelques airs connus (Lancez les et devinez les):
 
 - Do2 Croche, Ré2 Croche, Mi2 Croche, Do2 Croche, Ré2 Noire, Ré2 Croche, Mi2 Croche, Fa2 Noire, Fa2 Noire, Mi2 Noire, Mi2 Noire, Do2 Croche, Ré2 Croche, Mi2 Croche, Do2 Croche, Ré2 Noire, Ré2 Croche, Mi2 Croche, Fa2 Noire, Sol2 Noire, Do2 Noire
