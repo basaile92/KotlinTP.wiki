@@ -2,6 +2,7 @@
 
 
 ## Court Setup
+Pour le projet:
 
 -Lancez Android Studio 3.0 sur votre machine.
 
@@ -9,10 +10,14 @@
 
 -Ajoutez: https://github.com/basaile92/KotlinTP.git dans Git repository URL.
 
-Pour l'emulateur
+Pour l'emulateur:
 
 -Sélectionnez AVD Manager
 ![Indication AVD Manager](https://i.stack.imgur.com/ihMMq.png)
+
+-Sélectionnez "Create Virtual Device", "Nexus 5X" et "API 27" tout en avançant dans les menus en appuyant sur "Next" puis à la fin sur "Finish".
+
+Votre environnement de travail est prêt.
 
 ## Introduction
 
