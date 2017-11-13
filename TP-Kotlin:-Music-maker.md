@@ -150,5 +150,11 @@ public class Output2 {
 
 Vous pouvez maintenant vous amuser à lancer l'application sur l'émulateur. Ajoutez des notes à votre partition puis jouez la partition. 
 
+Quelques airs connus (Lancez les et deviner les):
 
-Si vous avez encore du temps, vous pouvez vous entraîner sur les différents idioms de Kotlin: [ICI](https://try.kotlinlang.org/#/Kotlin%20Koans/Introduction/Hello,%20world!/Task.kt) .
+- DO Croche, Ré Croche, Mi Noire, Sol Noire, Mi Noire, Ré Noire, Do Blanche, Do Noire, Mi Croche, Sol Croche, La Noire, Do2 Noire, Si Noire, Sol Noire, Mi Blanche, Fa Croche, Mi Croche, Ré Noire
+
+- 
+-
+
+Bonus: Si vous avez encore du temps, vous pouvez vous entraîner sur les différents idioms de Kotlin: [ICI](https://try.kotlinlang.org/#/Kotlin%20Koans/Introduction/Hello,%20world!/Task.kt) .
