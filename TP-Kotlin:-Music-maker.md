@@ -1,6 +1,5 @@
 # TP Kotlin: Music Maker
 
-![Tchaïcovski - Le lac des cygnes](http://www.note4piano.com/img/art/couvertures/ebra094a.jpg)
 
 ## Court Setup
 
@@ -14,6 +13,8 @@ Puisque ce TP met le focus sur Kotlin, nous vous fournirons les différentes par
 ## Quelques notions musicales
 
 ### Notes de musique:
+
+![La croche en clé de sol](https://upload.wikimedia.org/wikipedia/commons/thumb/2/2b/Audio_a.svg/220px-Audio_a.svg.png)
 
 Une note de musique est composée de plusieurs paramètres:
 - Une hauteur: la hauteur de la note détermine sa mélodie et son harmonie
@@ -45,6 +46,8 @@ ou f1 est la fréquence de la note en octave 1 et n est le numéro d'octave souh
 ### Partition
 
 Une partition est l'endroit ou sont inscrites les notes. On va simplifier le concept en disant que c'est uniquement une suite de notes dans ce TP.
+
+![Partition - Tchaïcovski - Le lac des cygnes](http://www.note4piano.com/img/art/couvertures/ebra094a.jpg)
 
 ## Travaux pratiques
 
