@@ -13,7 +13,7 @@ Puisque ce TP met le focus sur Kotlin, nous vous fournirons les différentes par
 
 ### Notes de musique:
 
-Une note de musique est composée de plusieurs choses:
+Une note de musique est composée de plusieurs paramètres:
 - Une hauteur: la hauteur de la note détermine sa mélodie et son harmonie
 - Une durée
 
