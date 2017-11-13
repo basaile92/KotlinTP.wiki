@@ -1,5 +1,7 @@
 # TP Kotlin: Music Maker
 
+![Tchaïcovski - Le lac des cygnes](http://www.note4piano.com/img/art/couvertures/ebra094a.jpg)
+
 ## Court Setup
 
 ## Introduction
