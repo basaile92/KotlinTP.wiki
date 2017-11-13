@@ -4,9 +4,13 @@
 ## Court Setup
 
 -Lancez Android Studio 3.0 sur votre machine.
+
 -Cliquez sur Checkout from Version Control et sélectionnez Git.
+
 -Ajoutez: https://github.com/basaile92/KotlinTP.git dans Git repository URL.
+
 Pour l'emulateur
+
 -Sélectionnez AVD Manager
 ![Indication AVD Manager](https://i.stack.imgur.com/ihMMq.png)
 
