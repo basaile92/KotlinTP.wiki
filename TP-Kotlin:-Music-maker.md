@@ -5,19 +5,7 @@
 
 ## Court Setup
 
-Avant tout: Si vous avez un dossier `~/.android` je vous invite à le supprimer :)
-
-1. Lancer l'installateur qui aura pour objectif de télécharger les packets Androids et de créer l'émulateur qui va bien
-```
-/home/m2iagl/svirchevsky/public/checkAndroid
-```
-_Un utilitaire est la pour vous aider à libérer de l'espace en cas de pépin: `/home/m2iagl/svirchevsky/public/cleanSpace`_
-
-2. Lancez Android Studio 3.0 sur votre machine.
-3. Suivez les instructions du wizard en sélectionnant "standard"
-4. Cliquez sur Checkout from Version Control et sélectionnez Git. (ou passer par un terminal avec git clone)
-5. Ajoutez: https://github.com/basaile92/KotlinTP.git dans Git repository URL. (et dans ce cas vous "importer un projet" avec gradle)
-6. Vous êtes prêt pour le TP!
+[Installation & Configuration](https://github.com/nsvir/android3Wizard)
 
 Pour tester régulièrement votre projet, appuyez sur l'icone "Run" dans Android Studio et sélectionner l'émulateur créé.
 ![Run](https://1.bp.blogspot.com/-tiW6x503J_c/WLhSflDxIHI/AAAAAAAAD8A/EUwQJ8GmeCQzTT9OBG-KR8x9qumvVyhcwCLcB/s1600/Screen%2BShot%2B2017-03-02%2Bat%2B9.12.10%2BAM.png)
