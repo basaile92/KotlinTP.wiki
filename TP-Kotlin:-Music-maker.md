@@ -150,7 +150,7 @@ Vous pouvez maintenant vous amuser à lancer l'application sur l'émulateur. Ajo
 
 Quelques airs connus (Lancez les et devinez les):
 
-- DO Croche, Ré Croche, Mi Croche, Do Croche, Ré Noire, Ré Croche, Mi Croche, Fa Noire, Fa Noire, Mi Noire, Mi Noire, DO Croche, Ré Croche, Mi Croche, Do Croche, Ré Noire, Ré Croche, Mi Croche, Fa Noire, Sol Noire, Do Noire
-- DO Croche, Ré Croche, Mi Noire, Sol Noire, Mi Noire, Ré Noire, Do Blanche, Do Noire, Mi Croche, Sol Croche, La Noire, Do2 Noire, Si Noire, Sol Noire, Mi Blanche, Fa Croche, Mi Croche, Ré Noire
+- Do Croche, Ré Croche, Mi Croche, Do Croche, Ré Noire, Ré Croche, Mi Croche, Fa Noire, Fa Noire, Mi Noire, Mi Noire, Do Croche, Ré Croche, Mi Croche, Do Croche, Ré Noire, Ré Croche, Mi Croche, Fa Noire, Sol Noire, Do Noire
+- Do Croche, Ré Croche, Mi Noire, Sol Noire, Mi Noire, Ré Noire, Do Blanche, Do Noire, Mi Croche, Sol Croche, La Noire, Do2 Noire, Si Noire, Sol Noire, Mi Blanche, Fa Croche, Mi Croche, Ré Noire
 
 Bonus: Si vous avez encore du temps, vous pouvez vous entraîner sur les différents idioms de Kotlin: [ICI](https://try.kotlinlang.org/#/Kotlin%20Koans/Introduction/Hello,%20world!/Task.kt) .
