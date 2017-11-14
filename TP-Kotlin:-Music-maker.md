@@ -120,7 +120,7 @@ package musicoutput;
         import android.media.AudioManager;
         import android.media.AudioTrack;
 
-public class Output2 {
+public class Output {
 
     private static AudioTrack generateTone(double freqHz, int durationMs)
     {
