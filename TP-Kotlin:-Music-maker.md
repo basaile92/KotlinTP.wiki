@@ -122,7 +122,7 @@ package musicoutput;
 
 public class Output {
 
-    private static AudioTrack generateTone(double freqHz, int durationMs)
+    public static AudioTrack generateTone(double freqHz, int durationMs)
     {
         int count = (int)(44100.0 * 2.0 * (durationMs / 1000.0)) & ~1;
         short[] samples = new short[count];
