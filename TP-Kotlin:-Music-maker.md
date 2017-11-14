@@ -66,7 +66,7 @@ Pour représenter les différents types on aura besoin de ces classes:
 
 Vous créerez ces 4 classes dans un package music qui lui se trouvera dans (app/java).
 
-1. Créer la classe NoteHauteur. NoteHauteur est un type énumératif comportant comme paramètre la fréquence associée à la note en octave 1 (Float)
+1. Créer le package music puis créer la classe NoteHauteur. NoteHauteur est un type énumératif comportant comme paramètre la fréquence associée à la note en octave 1 (Float)
 
 2. Créer une fonction statique dans la classe NoteHauteur: stringToNoteHauteur(s : String): NoteHauteur. Ajouter le corps suivant à la fonction (adaptez le en fonction des types énumérés que vous avez produit:
 
@@ -110,7 +110,7 @@ Vous créerez ces 4 classes dans un package music qui lui se trouvera dans (app/
 
 9. Créer une fonction toStringList(): ArrayList<String>. Elle transforme la partition en une liste de chaînes de caractères décrivant chacune des notes de la partition.
 
-10. Créer une classe Output dans un package musicoutput. Copier coller le code java suivant à l'intérieur et transformez le en Kotlin grâce à l'outil:
+10. Créer un package musicoutput puis créer dedans une classe Output. Copier coller le code java suivant à l'intérieur et transformez le en Kotlin grâce à l'outil:
 
 ```java
 
