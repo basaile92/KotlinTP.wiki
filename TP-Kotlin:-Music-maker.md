@@ -6,6 +6,7 @@
 
 [Slides Technique](https://docs.google.com/presentation/d/1FE8ygp-lQRYmgsw4d2HaNq_GzgVc94E2I7eBAgphTlU/edit#slide=id.p)
 
+[TroubleShot](https://github.com/nsvir/android3Wizard/blob/master/README.md#troubleshot-android-sdk-missing--not-define--etc-)
 ## Court Setup
 
 [Installation & Configuration](https://github.com/nsvir/android3Wizard)
