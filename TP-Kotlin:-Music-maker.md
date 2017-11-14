@@ -2,6 +2,8 @@
 
 # TP Kotlin: Music Maker
 
+Présentation:
+Technique: https://docs.google.com/presentation/d/1FE8ygp-lQRYmgsw4d2HaNq_GzgVc94E2I7eBAgphTlU/edit#slide=id.p
 
 ## Court Setup
 
